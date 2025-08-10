@@ -1,0 +1,22 @@
+﻿Image_Name,Name,Type,Material,Dia (mm),Pitch (mm),Length (mm),Thick (mm),Head Dia (mm),Head Thick (mm),Side (mm)
+bolt1_img1.jpg,M6 × 20 Hex Head Screw,Hex Head Screw (Fully Threaded),SS 18-8 (A2),6,1,20,—,10,4.24,—
+bolt1_img2.jpg,M6 × 20 Hex Head Screw,Hex Head Screw (Fully Threaded),SS 18-8 (A2),6,1,20,—,10,4.24,—
+bolt1_img3.jpg,M6 × 20 Hex Head Screw,Hex Head Screw (Fully Threaded),SS 18-8 (A2),6,1,20,—,10,4.24,—
+bolt1_img4.jpg,M6 × 20 Hex Head Screw,Hex Head Screw (Fully Threaded),SS 18-8 (A2),6,1,20,—,10,4.24,
+bolt1_img5.jpg,M6 × 20 Hex Head Screw,Hex Head Screw (Fully Threaded),SS 18-8 (A2),6,1,20,—,10,4.24,
+bolt1_img6.jpg,M6 × 20 Hex Head Screw,Hex Head Screw (Fully Threaded),SS 18-8 (A2),6,1,20,—,10,4.24,
+bolt1_img7.jpg,M6 × 20 Hex Head Screw,Hex Head Screw (Fully Threaded),SS 18-8 (A2),6,1,20,—,10,4.24,
+nut1_img1.jpg,M6 Hex Nut,Hex Nut,SS 304 (A2-70),6,1,—,5.2,—,—,10
+nut1_img2.jpg,M6 Hex Nut,Hex Nut,SS 304 (A2-70),6,1,—,5.2,—,—,10
+nut1_img3.jpg,M6 Hex Nut,Hex Nut,SS 304 (A2-70),6,1,—,5.2,—,—,10
+nut1_img4.jpg,M6 Hex Nut,Hex Nut,SS 304 (A2-70),6,1,—,5.2,—,—,10
+nut1_img5.jpg,M6 Hex Nut,Hex Nut,SS 304 (A2-70),6,1,—,5.2,—,—,10
+nut2_img1.jpg,M3 Hex Nut,Hex Nut,SS 304 (A2-70),3,0.5,—,4,—,—,7
+nut2_img2.jpg,M3 Hex Nut,Hex Nut,SS 304 (A2-70),3,0.5,—,4,—,—,7
+nut2_img3.jpg,M3 Hex Nut,Hex Nut,SS 304 (A2-70),3,0.5,—,4,—,—,7
+nut2_img4.jpg,M3 Hex Nut,Hex Nut,SS 304 (A2-70),3,0.5,—,4,—,—,7
+screw1_img1.jpg,Cheese Head Slot Screw,Cheese Head Slot Screw,SS A2 (assumed),3,0.5,20.5,—,5.5,2,—
+screw1_img2.jpg,Cheese Head Slot Screw,Cheese Head Slot Screw,SS A2 (assumed),3,0.5,20.5,—,5.5,2,—
+screw1_img3.jpg,Cheese Head Slot Screw,Cheese Head Slot Screw,SS A2 (assumed),3,0.5,20.5,—,5.5,2,—
+screw1_img4.jpg,Cheese Head Slot Screw,Cheese Head Slot Screw,SS A2 (assumed),3,0.5,20.5,—,5.5,2,—
+screw1_img5.jpg,Cheese Head Slot Screw,Cheese Head Slot Screw,SS A2 (assumed),3,0.5,20.5,—,5.5,2,—
